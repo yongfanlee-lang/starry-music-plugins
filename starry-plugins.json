@@ -1,0 +1,33 @@
+{
+  "name": "星空音乐内置音源",
+  "plugins": [
+    {
+      "name": "酷狗音乐",
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/kugou.js"
+    },
+    {
+      "name": "咪咕音乐",
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/migu.js"
+    },
+    {
+      "name": "汽水音乐",
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/qishui.js"
+    },
+    {
+      "name": "哔哩哔哩",
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/bilibili.js"
+    },
+    {
+      "name": "快手",
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/kuaishou.js"
+    },
+    {
+      "name": "猫耳FM",
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/maoerfm.js"
+    },
+    {
+      "name": "音悦台",
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/yinyuetai.js"
+    }
+  ]
+}
