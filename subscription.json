@@ -3,31 +3,31 @@
   "plugins": [
     {
       "name": "酷狗音乐",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/yongfanlee-lang/starry-music-plugins/main/v2/kugou.js"
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/kugou.js"
     },
     {
       "name": "咪咕音乐",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/yongfanlee-lang/starry-music-plugins/main/v2/migu.js"
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/migu.js"
     },
     {
       "name": "汽水音乐",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/yongfanlee-lang/starry-music-plugins/main/v2/qishui.js"
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/qishui.js"
     },
     {
       "name": "哔哩哔哩",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/yongfanlee-lang/starry-music-plugins/main/v2/bilibili.js"
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/bilibili.js"
     },
     {
       "name": "快手",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/yongfanlee-lang/starry-music-plugins/main/v2/kuaishou.js"
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/kuaishou.js"
     },
     {
       "name": "猫耳FM",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/yongfanlee-lang/starry-music-plugins/main/v2/maoerfm.js"
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/maoerfm.js"
     },
     {
       "name": "音悦台",
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/yongfanlee-lang/starry-music-plugins/main/v2/yinyuetai.js"
+      "url": "https://cdn.jsdelivr.net/gh/yongfanlee-lang/starry-music-plugins@main/v2/yinyuetai.js"
     }
   ]
 }
